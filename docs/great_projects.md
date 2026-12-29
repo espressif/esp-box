@@ -61,3 +61,23 @@ The project supports both internal storage using LittleFS and external storage v
 ### Project description
 
 The ESP32-S3-BOX-3-JoyStick hardware system comprises the ESP32-S3-BOX-3 development board, JoyStick controller, and ESP32-S3-USB-Bridge receiver. The ESP32-S3-BOX-3 serves as the main controller, connecting to the JoyStick controller and ESP32-S3-USB-Bridge receiver through a PCI-E interface. The system operates in "Game Mode" and "RC Remote Control Mode." In Game Mode, it supports USB-HID and BLE-HID protocols for computer gaming control, as well as an NES emulator mode. In RC Remote Control Mode, it utilizes the ESP-NOW wireless communication protocol to pair with ESP32-S3-USB-Bridge and other Espressif development boards, enabling wireless control of RC vehicles and ESP-Drone quadcopters.
+
+
+
+## XiaoZhi AI - An Open-Source Real-Time Voice and Multimodal AI Interaction System
+
+### Project Source
+
+[GitHub link](https://github.com/78/xiaozhi-esp32)
+
+[Documentation & Flashing Guides](https://docs.xiaozhi.me/en/)
+
+[Cloud Console](https://xiaozhi.me)
+
+### Project description
+
+XiaoZhi AI (78/xiaozhi-esp32) is an open-source ESP32-family hardware reference implementation and open communication protocol specification for real-time voice and multimodal AI interaction on smart hardware, released under the MIT License. Built on ESP-IDF and ESP-SR, it includes native board support for ESP32-S3-BOX-3, ESP32-S3-BOX, and ESP32-S3-BOX-Lite.
+
+On ESP-BOX series hardware, the firmware handles offline wake-word detection via ESP-SR, Opus audio streaming, LCD status/emoji UI (with optional animated expression rendering on ESP32-S3-BOX-3 and ESP32-S3-BOX), and local peripheral control through device-side Model Context Protocol (MCP). On AEC-capable hardware with playback reference capture (such as ESP32-S3-BOX-3), it supports device-side acoustic echo cancellation (AEC) for real-time full-duplex voice conversation.
+
+Devices connect over Wi-Fi to the xiaozhi.me cloud agent platform by default (supporting streaming ASR/LLM/TTS and end-to-end voice models, customizable personas, speaker recognition, long-term memory, and cloud-side MCP integrations), or to self-hosted backend services via the open MQTT + UDP and WebSocket protocols specified in the repository.
